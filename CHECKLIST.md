@@ -9,8 +9,8 @@
 
 | Stage | Topic | Status | Mentor Verified |
 | :--- | :--- | :--- | :--- |
-| **Stage 0** | Git, GitHub & Project Setup | `In Progress` | [ ] |
-| **Stage 1** | HTML, CSS & Vanilla JavaScript | `Not Started` | [ ] |
+| **Stage 0** | Git, GitHub & Project Setup | `Done` | [x] |
+| **Stage 1** | HTML, CSS & Vanilla JavaScript | `In Progress` | [ ] |
 | **Stage 2** | FastAPI + MongoDB + `.env` | `Not Started` | [ ] |
 | **Stage 3** | Connect Frontend to Backend (`fetch` + CORS) | `Not Started` | [ ] |
 | **Stage 4** | React + MERN Comparison | `Not Started` | [ ] |
@@ -23,13 +23,13 @@
 
 ## Stage 0: Git, GitHub & Project Structure
 - **Concept Check**
-  - [ ] Understand what Git does vs GitHub
-  - [ ] Know what files belong in `.gitignore` (`venv/`, `node_modules/`, `__pycache__/`, `.env`) and why
+  - [x] Understand what Git does vs GitHub
+  - [x] Know what files belong in `.gitignore` (`venv/`, `node_modules/`, `__pycache__/`, `.env`) and why
 - **Build Tasks**
-  - [ ] Create `habit-tracker/` with `frontend/` and `backend/` folders
-  - [ ] Run `git init` and create `.gitignore`
-  - [ ] Create a GitHub repository and push initial commit
-- **Mentor Check:** [ ] Folder layout & `.gitignore` reviewed
+  - [x] Create `Task_Tracker/` with `frontend/` and `backend/` folders
+  - [x] Run `git init` and create `.gitignore`
+  - [x] Create a GitHub repository and push initial commit
+- **Mentor Check:** [x] Folder layout & `.gitignore` reviewed
 
 ---
 
@@ -146,7 +146,7 @@
 
 | Tool | Understood How It Works? | Knows Pros & Cons? | Knows When NOT to Use? |
 | :--- | :---: | :---: | :---: |
-| Git / GitHub | [ ] | [ ] | [ ] |
+| Git / GitHub | [x] | [x] | [x] |
 | HTML / CSS / Vanilla JS | [ ] | [ ] | [ ] |
 | FastAPI | [ ] | [ ] | [ ] |
 | MongoDB (vs SQL) | [ ] | [ ] | [ ] |
